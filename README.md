@@ -20,11 +20,11 @@ simple **Say My Name** application.
 
 
 <div align="center">
-  <img src="tkinter/result/space-game1.png" alt="space1" />
+  <img src="tkinter/result/space-game1.png" alt="Space Game" width="40%" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="tkinter/result/space-game2.png" alt="Game Over" width="40%" />
 </div>
-<div align="center">
-  <img src="tkinter/result/space-game2.png" alt="space1" />
-</div>
+
 
 simple **Space Game** application.
 
